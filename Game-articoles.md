@@ -1,1 +1,0 @@
-[Regolamento e penalità](a)

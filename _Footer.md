@@ -1,0 +1,1 @@
+[Regolamento e penalità](https://github.com/Croc-Prog-github/The-Bocchette-2/wiki/Regolamento-e-Penalit%C3%A0)

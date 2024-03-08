@@ -1,4 +1,3 @@
-# Guida al Terminale di The Bocchette 2
 In questa guida è scritto come usare tutti i comandi della console di The bocchete 2.<br>
 Nota: Solo gli account sviluppatore hanno accesso alla console: dal menù principale del Battle Royale.
 ## Comandi iniziali

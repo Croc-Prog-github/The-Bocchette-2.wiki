@@ -1,4 +1,4 @@
-Qui sono scritte tutte le regole da rispettare e le le panalità per chi non le rispetta.
+Qui sono scritte tutte le regole da rispettare e le penalità per chi non le rispetta.
 ## Regolamento generale
 - No cheeting, No macro, No aimbot
 - No teaming

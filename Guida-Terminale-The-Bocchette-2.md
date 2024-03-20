@@ -1,6 +1,6 @@
 In questa guida è illustrato come usare molti dei comandi del Terminale di The Bocchete 2.<br>
 > [!IMPORTANT] 
-> Solo gli Account Sviluppatore hanno accesso alla console di TB2, che si trova nel menù principale della Lobby.
+> Solo gli utenti con Account Sviluppatore hanno accesso alla console di TB2, che si trova nel menù principale della Lobby.
 
 ## Comandi di sistema del Terminale
 I comandi di sistema servono per visualizzare valori e per modificare impostazioni comuni, questi sono i principali comandi:
